@@ -59,7 +59,7 @@ figcaption, .pair-caption { margin-top: 10px; font-size: 13px; color: var(--mute
 .actions { display: flex; gap: 16px; flex-wrap: wrap; }
 .skip { position: absolute; z-index: 50; left: 12px; top: -150px; padding: 12px; background: white; color: #222; }
 .skip:focus { top: 8px; }
-.entry-site-header { position: sticky; top: 0; z-index: 5; background: rgba(15, 15, 15, 0.80); backdrop-filter: blur(8px); -webkit-backdrop-filter: blur(8px); color: var(--light); border-bottom: 1px solid #393632; }
+.entry-site-header { position: sticky; top: 0; z-index: 5; background: rgba(15, 15, 15, 0.83); backdrop-filter: blur(8px); -webkit-backdrop-filter: blur(8px); color: var(--light); border-bottom: 1px solid #393632; }
 .header-inner { width: min(92%, 1480px); margin: auto; min-height: 79px; display: flex; justify-content: space-between; align-items: center; gap: 28px; }
 .brand { display: inline-flex; align-items: center; gap: 8px; color: var(--light); line-height: 1.02; flex-shrink: 0; }
 .brand:hover { text-decoration: none; }
