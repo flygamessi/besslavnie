@@ -1,0 +1,6 @@
+# Static frontend. The existing lead backend remains on its own domain.
+[build]
+  publish = "."
+
+[build.processing.html]
+  pretty_urls = false
